@@ -82,7 +82,7 @@ nepal-tourism-powerbi-dashboard/
 │   └── Tourism_Earnings.csv
 │
 ├── Dashboard/
-│   └── Nepal_Tourism_Dashboard.pbix
+│   └── Nepal Tourism & Economic Insights Dashboard.pbix
 │
 ├── Screenshots/
 │   └── nepal-tourism-dashboard.png
